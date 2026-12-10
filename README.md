@@ -4,7 +4,7 @@
 
 ## Secure/Multipurpose Internet Mail Extensions (S/MIME) Version 4.0 Certificate Handling
 
-* [Editor's Copy](https://lamsp-wg.github.io/smime-v5/#go.draft-ietf-lamps-rfc8550bis.html)
+* [Editor's Copy](https://lamps-wg.github.io/smime-v5/#go.draft-ietf-lamps-rfc8550bis.html)
 * [Datatracker Page](https://datatracker.ietf.org/doc/draft-ietf-lamps-rfc8550bis)
 * [Individual Draft](https://datatracker.ietf.org/doc/html/draft-lamps-lamps-rfc8550bis)
 * [Compare Editor's Copy to WG Draft](https://lamps-wg.github.io/smime-v5/#go.draft-ietf-lamps-rfc8550bis.diff)
