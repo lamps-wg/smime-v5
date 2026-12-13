@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-11-24T07:43:10.977132+00:00",
+  "timestamp": "2026-12-13T10:56:40.099303+00:00",
   "repo": "lamps-wg/smime-v5",
   "labels": [
     {
@@ -140,7 +140,7 @@
     {
       "number": 11,
       "id": "I_kwDOSg7Q3M8AAAABfidnyQ",
-      "title": "Update References",
+      "title": "Update Internal References",
       "url": "https://github.com/lamps-wg/smime-v5/issues/11",
       "state": "OPEN",
       "author": "seanturner",
@@ -149,7 +149,7 @@
       "labels": [],
       "body": "Review and update references to RFCs, ASN.1, and FIPS and internal references too.",
       "createdAt": "2026-11-16T00:18:55Z",
-      "updatedAt": "2026-11-16T00:18:55Z",
+      "updatedAt": "2026-12-10T19:36:52Z",
       "closedAt": null,
       "comments": []
     },
@@ -713,6 +713,32 @@
           "comments": []
         }
       ]
+    },
+    {
+      "number": 16,
+      "id": "PR_kwDOSg7Q3M8AAAABV18S9Q",
+      "title": "Fixing link",
+      "url": "https://github.com/lamps-wg/smime-v5/pull/16",
+      "state": "OPEN",
+      "author": "seanturner",
+      "authorAssociation": "COLLABORATOR",
+      "assignees": [],
+      "labels": [],
+      "body": "",
+      "createdAt": "2026-12-10T18:43:12Z",
+      "updatedAt": "2026-12-10T18:43:12Z",
+      "baseRepository": "lamps-wg/smime-v5",
+      "baseRefName": "main",
+      "baseRefOid": "a8f093f8875e6ab2fceed274950a9e5b073eb08f",
+      "headRepository": "lamps-wg/smime-v5",
+      "headRefName": "seanturner-readme-link",
+      "headRefOid": "387507dccd20d762df7511df075cf8f3626a5090",
+      "closedAt": null,
+      "mergedAt": null,
+      "mergedBy": null,
+      "mergeCommit": null,
+      "comments": [],
+      "reviews": []
     }
   ]
 }
