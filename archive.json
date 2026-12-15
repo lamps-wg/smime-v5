@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-13T10:56:40.099303+00:00",
+  "timestamp": "2026-12-15T17:45:16.568828+00:00",
   "repo": "lamps-wg/smime-v5",
   "labels": [
     {
@@ -719,24 +719,26 @@
       "id": "PR_kwDOSg7Q3M8AAAABV18S9Q",
       "title": "Fixing link",
       "url": "https://github.com/lamps-wg/smime-v5/pull/16",
-      "state": "OPEN",
+      "state": "MERGED",
       "author": "seanturner",
       "authorAssociation": "COLLABORATOR",
       "assignees": [],
       "labels": [],
       "body": "",
       "createdAt": "2026-12-10T18:43:12Z",
-      "updatedAt": "2026-12-10T18:43:12Z",
+      "updatedAt": "2026-12-14T00:07:09Z",
       "baseRepository": "lamps-wg/smime-v5",
       "baseRefName": "main",
       "baseRefOid": "a8f093f8875e6ab2fceed274950a9e5b073eb08f",
       "headRepository": "lamps-wg/smime-v5",
       "headRefName": "seanturner-readme-link",
       "headRefOid": "387507dccd20d762df7511df075cf8f3626a5090",
-      "closedAt": null,
-      "mergedAt": null,
-      "mergedBy": null,
-      "mergeCommit": null,
+      "closedAt": "2026-12-14T00:07:09Z",
+      "mergedAt": "2026-12-14T00:07:09Z",
+      "mergedBy": "bcr",
+      "mergeCommit": {
+        "oid": "d9604a79b4793433f0307f9c5e92147d8be08565"
+      },
       "comments": [],
       "reviews": []
     }
